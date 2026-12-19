@@ -15,4 +15,4 @@
 
 ## Установка
 ```bash
-curl -fsSL [https://raw.githubusercontent.com/Proxy762/hydra-monitor/main/install-hydra-monitor.sh](https://raw.githubusercontent.com/Proxy762/hydra-monitor/main/install-hydra-monitor.sh) | sudo bash
+curl -fsSL https://raw.githubusercontent.com/Proxy762/hydra-monitor/main/install-hydra-monitor.sh | bash
